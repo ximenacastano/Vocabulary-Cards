@@ -1,0 +1,5 @@
+{
+  "name": "Tarjetas de Vocabulario",
+  "description": "Herramienta web para docentes que permite crear y practicar tarjetas de vocabulario. Interfaz en español latinoamericano, funciona offline y está optimizada para el aula.",
+  "requestFramePermissions": []
+}
